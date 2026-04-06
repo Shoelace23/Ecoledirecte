@@ -1,0 +1,16 @@
+# Secrets — NE JAMAIS versionner
+.env
+.env.*
+!env.example
+
+# Données extraites (données personnelles élève)
+output/
+
+# Dépendances
+node_modules/
+
+# Build
+dist/
+
+# macOS
+.DS_Store

@@ -1,0 +1,20 @@
+{
+  "name": "ecoledirecte-extractor",
+  "version": "1.0.0",
+  "description": "Extraction des données EcoleDirecte (notes, EDT, cahier de texte, messagerie)",
+  "scripts": {
+    "start": "ts-node ecoledirecte-extractor.ts",
+    "build": "tsc",
+    "run-js": "node dist/ecoledirecte-extractor.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.2",
+    "dotenv": "^16.4.5",
+    "json2csv": "^6.0.0-alpha.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  }
+}
